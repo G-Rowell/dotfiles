@@ -1,5 +1,6 @@
 configuration{
-    modi: "drun,window,usb:~/.config/rofi/scripts/usb-mount.sh,screenshot:~/.config/rofi/scripts/screenshot.sh,power:~/.config/rofi/scripts/power.sh";
+    modi: "drun,window,layouts:~/.config/rofi/scripts/layouts.sh,usb:~/.config/rofi/scripts/usb-mount.sh,screenshot:~/.config/rofi/scripts/screenshot.sh,power:~/.config/rofi/scripts/power.sh";
+    display-layouts: "   Layouts ";
     lines: 5;
     font: "SauceCodePro Nerd Font 14";
     show-icons: true;
