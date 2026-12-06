@@ -107,7 +107,7 @@ alias .....='cd ../../../..'
 
 # Some `git` aliases
 alias ga='git add'
-alias gs='git status; echo; git show -q'
+alias gs='git status; echo; git --no-pager log -1 --format="%C(yellow)%h%C(reset) %s%n%C(dim)%an, %ar%C(reset)%C(auto)%d"'
 ## Git status status, what is ahead & behind for branches
 alias gss='git for-each-ref --sort=-committerdate refs/heads/ --count=50 \
   --format="%(refname:short)|%(upstream:short)|%(upstream:track)" \
