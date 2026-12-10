@@ -31,6 +31,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("copyq --start-server hide")
 	hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
+	hl.exec_cmd("kitty zsh -ic 'fastfetch; cfg fetch; cfg status; exec zsh'")
 end)
 
 -------------------------------
